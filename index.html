@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>arXiv Daily: Backfill (2026-12-06 to 2026-12-13)</title>
+    <title>arXiv Daily: 2026-12-14</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
     <style>
@@ -87,7 +87,7 @@
                 <div class="card">
                     <div class="card-header fw-bold">Interest Clusters</div>
                     <div class="card-body text-center p-2">
-                        <img src="analysis_results/cluster_visualization.png" class="img-fluid rounded" alt="2D Cluster plot of favorite papers">
+                        <img src="analysis_results/daily_cluster_map.png" class="img-fluid rounded" alt="2D Cluster plot of favorite papers">
                     </div>
                 </div>
             </div>
@@ -97,10 +97,1901 @@
     
 
     <div class="container py-4">
-        <header class="mb-4"><h1 class="display-5 text-center text-primary">arXiv: Backfill (2026-12-06 to 2026-12-13)</h1></header>
+        <header class="mb-4"><h1 class="display-5 text-center text-primary">arXiv: 2026-12-14</h1></header>
 
         
+        <div class="row justify-content-center">
+            <div class="col-lg-8 mb-4">
+                <div class="card">
+                    <div class="card-header fw-bold">Score Distribution of All Papers Found Today</div>
+                    <div class="card-body text-center p-2">
+                        <img src="analysis_results/score_distribution.png" class="img-fluid rounded" alt="Score distribution of all papers found today">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
 
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">1. Redshift slices without object catalogs: a learned transformation of the SPHEREx spectral cube
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Anže Slosar</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Bypassing source catalog generation, a local non-linear transformation directly converts low-resolution SPHEREx spectral cubes into large-scale redshift maps, mitigating blending issues and enabling percent-level cosmological parameter constraints through cross-correlations with CMB lensing. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">When generating redshift slices from photometric cosmological data one usually starts with a catalog of objects detected in the source images. A subset of these objects is selected with the aim of achieving a level of localization in redshift. In this paper we investigate a different approach where catalog generation is skipped altogether; instead source images are used to directly generate target redshift maps. This approach has the clear advantage that it avoids the problem of blending, which dominates for either low resolution or very deep data. The recently released SPHEREx DR1 offers an obvious trial case: its spectral cube has relatively low angular resolution (6.15&#34; detector pixels, resampled to 12.9&#34; on the sky), but many spectral channels (102). We use a trainable non-linear but local transformation on the full-resolution spectral cube data that generates a HEALPix Nside=2048 map. The transformation is optimized using a loss function that requires maximum correlation with a target sample of DESI spectroscopic galaxies and quasars on large scales in the area of overlap. Such a transformation can then be applied to the full SPHEREx survey area to achieve nearly full extragalactic sky redshift slice maps. We achieve reasonable redshift localization at redshifts below $z=1$. Beyond $z=1$ the maps still respond to structure out to $z\sim 3$, but with a rather poor redshift resolution. Because the transformation is local, the bias must be linear on large scales. The cross-correlation with the Planck and ACT lensing maps is detected at an aggregate significance of $110σ$ over the $\ell\leq 1535$ range ($79σ$ over linear scales $k_{\rm max}&lt;0.15h$/Mpc). We make proof-of-principle measurements of $σ_8$ and $Ω_m$ with percent-level statistical accuracy.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18664" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18664" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18664" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 11.1</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.38</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.CO</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">2. A posterior-predictive perspective on CMB and DESI consistency
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Marco Bonici, Will J. Percival, Nadir El Ariny, Ethan Smith</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Posterior predictive consistency checks reveal that the tension between CMB and DESI BAO data within flat $\Lambda$CDM can be resolved by systematic shifts in the CMB optical depth to reionization or the phenomenological lensing amplitude, eliminating the immediate necessity for dynamical dark energy. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">We investigate the posterior predictive consistency of cosmic microwave background (CMB) and Dark Energy Spectroscopic Instrument (DESI) second data release baryon acoustic oscillation (BAO) measurements using the leave-one-out probability integral transform (LOO-PIT). We consider three high-$\ell$ CMB likelihoods, Plik, HiLLiPoP, and HiLLiK, and quantify departures from predictive calibration using a dependence-aware pointwise calibration test. We find no significant inconsistencies within flat $Λ$CDM for CMB-only analyses. Combining CMB with DESI BAO within flat $Λ$CDM, however, leads to significant departures from posterior predictive calibration, as expected given the known tension between the matter densities recovered from each dataset individually. We investigate how a mis-measurement of either the optical depth to reionization, $τ$, or the lensing amplitude, would affect this conclusion from the LOO-PIT test. Replacing the low-$\ell$ polarization constraint on $τ$ with a prior centered at $τ=0.09$ restores predictive calibration, bringing the inferred $Ω_m$ closer to the DESI value. Allowing a larger or freely varying phenomenological lensing amplitude $A_{\rm lens}$ similarly restores predictive calibration. Our posterior predictive checks therefore show that CMB-DESI consistency under the $Λ$CDM model is sensitive to both the assumed optical depth and lensing amplitude, such that a miscalibration of either in the CMB data could account for the observed tension, without extending the cosmological model to include evolving dark energy.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18978" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18978" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18978" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 10.0</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.16</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.CO</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">3. Conditional random field sampling for high-redshift extensions of lightcone simulations with application to CMB lensing
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Lorenzo Fusari, Niall Jeffrey, Benjamin Joachimi</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Conditionally appending lognormal matter shells onto existing N-body simulation lightcones beyond $z \approx 2$ produces computationally inexpensive, unbiased CMB lensing convergence maps that seamlessly match low-redshift structure for joint cosmological analyses. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">We present a conditional sampling method that extends an N-body simulation-based lightcone with lognormal matter shells up to last scattering, which enables accurate modelling of lensing by the cosmic microwave background (CMB). N-body lightcones that reach high redshift by replicating a simulation box repeat structures along the line of sight, which affects lensing statistics. At high redshift, however, the matter field is close to lognormal, and current CMB lensing analyses rest mainly on two-point statistics. Each new shell is drawn conditionally on the preceding shells within a chosen comoving correlation length, so that large-scale structure continues across the boundary. We validate the method on the Gower Street simulation suite, which samples hundreds of cosmologies. We keep its N-body shells up to $z \approx 2$, the range of the galaxy surveys the suite was designed for, and generate the shells beyond. The mean convergence power spectrum bias is consistent with zero ($-0.11\% \pm 0.15\%$ across a 60-simulation validation sample spanning $σ_8 \in [0.42, 1.26]$) over the multipole range $20 \leq \ell \leq 1500$. The method adds CMB lensing maps to existing simulation suites at a cost of about 15 CPU core-hours per realisation. The resulting lightcones share their low-redshift matter with the galaxy lensing maps of the same simulations, supporting joint galaxy and CMB lensing analyses, including simulation-based inference. With this paper we release the CMB lensing convergence maps of the $\sim$500 Gower Street simulations, together with the code.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18793" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18793" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18793" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.7</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.06</span>
+                        <span class="badge bg-primary">Semantic Score: 0.94</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.CO</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">4. SIG4: A Public SIDM Simulation Package Based on GADGET-4
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Haoyu Sang, Demao Kong, Simeon Bird, Hai-Bo Yu</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Implementing an accelerated neighbor-sampling and multi-scattering scheme within Gadget-4, the SIG4 simulation module achieves up to a ten-fold speedup for velocity-dependent self-interacting dark matter and demonstrates that halo evolution strongly depends on the choice of scattering partners. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">We present SIG4, a new self-interacting dark matter (SIDM) simulation module implemented in Gadget-4. SIG4 adopts a modified cumulative-probability neighbor-sampling algorithm, a root-worker parallelization framework for multi-rank execution, and a stochastic scheme to account for multiple scattering events involving a single particle within one timestep. It supports both constant and velocity-dependent scattering cross sections. We validate SIG4 against analytical predictions and existing SIDM simulations. For velocity-dependent cross sections, SIG4 can be up to one order magnitude faster than an existing SIDM implementation based on Gadget-2. We find that halo evolution depends not only on the total scattering rate but also on the choice of scattering partners. We further investigate the impact of multiple scatterings on energy conservation and find that it depends on the multiple-scattering tolerance, particularly during deep core collapse. These results highlight the importance of neighbor selection and multiple-scattering treatment in N-body SIDM simulations. The SIG4 simulation package provides an efficient tool for studying SIDM across a broad range of models and halo mass scales and is publicly available at https://github.com/hchjm100/sig4.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17603" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17603" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17603" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.5</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.95</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.CO</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">5. Detecting memorization in jet generative models with neural scaling laws
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Gregor Kasieczka, Ian Pang, Agni Purani, David Shih</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> A diagnostic test based on neural network scaling laws detects event memorization in high-dimensional generative architectures, uncovering evidence of training set memorization in autoregressive models while finding conditional flow matching models to be robust against overfitting. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Given the rapid adoption of generative models across many areas of high energy physics, developing an understanding of their properties and shortcomings, especially in high-dimensional spaces, is of paramount importance. Building on work on scaling laws for neural networks, we introduce a test that identifies memorization of training events by a generative model. This kink test relies on a telltale deviation in the scaling of an additional classifier model when training on synthetic data (over)sampled from a generative model. Applying this test to generative models for jets at the LHC, we find evidence for memorization in models based on the autoregressive GPT architecture, but not models based on conditional flow matching. This confirms previous evidence for memorization and overfitting from earlier studies of the performance gap between state-of-the-art classifiers and the Neyman-Pearson optimal classification score. Our results further underscore how subtle and difficult to detect memorization can be in high-dimensional generative models, and the importance of carefully validating their performance.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17524" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17524" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17524" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.4</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.94</span>
+                        
+                            <span class="badge bg-secondary">hep-ph</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">6. Put priors on what you want to measure: strongly- versus weakly-parametrized models in gravitational-wave population analyses
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Simona J. Miller, Jack Heinzel, Amanda M. Farah, Sofía Álvarez-López</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Analysis of gravitational-wave population modeling indicates that while Gaussian models reliably recover underlying population moments in the absence of selection effects, weakly parameterized binned models suffer from prior-induced biases that can be mitigated by placing priors directly on the distribution moments. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Robust interpretation of the observed gravitational-wave source population requires distinguishing between features driven by data and those driven by modeling choices. However, trade-offs between flexibility, uncertainty, and interpretability complicate comparison between strongly-parametrized and weakly-parametrized models, particularly for poorly constrained binary parameters such as black hole spins. Motivated by discrepancies between strongly- and weakly-parameterized models for the binary black hole effective spin distribution inferred with the Fifth Gravitational-wave Transient Catalog, we present demonstrative case studies wherein we use a simple strongly-parametrized model (Gaussian) and weakly-parametrized model (series of bins) to recover the mean and standard deviation of simulated toy populations. We prove that a Gaussian population model will always correctly infer an underlying population&#39;s mean and standard deviation, in the limit of no selection effects and under the assumption of Gaussian single-event likelihoods with uncertainty uncorrelated with source parameters. In contrast, due to induced priors, binned population models&#39; moment recovery depends strongly on the choice of prior on bin heights. We identify that a Gaussian random field prior with a Matérn kernel enables correct moment inference and robustly captures behavior in the distribution tails in one dimension. In two dimensions, however, this same prior tends to over-estimate widths of population features when narrowing onsets rapidly. We propose placing priors directly onto quantities of interest (here, moments), even when using weakly-parametrized models, and show that this increases the accuracy of moment inference in the cases we consider.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18010" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18010" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18010" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.4</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.94</span>
+                        
+                            <span class="badge bg-secondary">gr-qc</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">7. From spherical CMB maps to cosmological constraints: neural Wiener filtering and optimal quadratic power spectrum estimation
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Belén Costanza, Claudia G. Scóccola, Matías Zaldarriaga</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Projecting partial-sky CMB polarization onto planar grids for neural network-based Wiener filtering combined with an optimal quadratic estimator reduces parameter uncertainties on the tensor-to-scalar ratio without requiring mask apodization. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">We present an extension of our neural network-based Wiener filtering framework for Cosmic Microwave Background (CMB) polarization to realistic partial-sky observations on the sphere. The method combines Wiener-filtered map reconstruction with an Optimal Quadratic Estimator (OQE) to recover the underlying $B$-mode power spectrum and constrain cosmological parameters. To retain the computational advantages of a two-dimensional convolutional U-Net architecture, spherical $Q$ and $U$ maps are projected onto regular planar grids before Wiener filtering. We show that the Equidistant projection minimizes the distortions and mode mixing introduced by this procedure. We test the complete pipeline using two partial-sky configurations representative of the Simons Observatory and QUBIC, including inhomogeneous noise and realistic sky coverage. The OQE recovers input power spectra that differ from the fiducial model used to construct the estimator and yields smaller bandpower uncertainties than the standard pseudo-$C_\ell$ approach, with the largest improvement at low multipoles, where the primordial $B$-mode contribution is most relevant. For the SO-like survey geometry, constraining $r$ and $A_L$ from $B$-mode bandpowers over $24 \le \ell &lt; 927$, the OQE reduces the marginalized uncertainties by $12$--$13\%$ on $r$ and $9$--$11\%$ on $A_L$ relative to the pseudo-$C_\ell$ estimator with C1 apodizations of $5^\circ$ and $10^\circ$, while the OQE does not require mask apodization. Parameter inference over 200 independent realizations shows no appreciable systematic offset in the recovered parameters, and the residual shifts associated with the choice of fiducial cosmology are substantially reduced after a single iterative update.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18551" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18551" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18551" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.4</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.94</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.CO</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">8. Wide Area VISTA Extragalactic Survey (WAVES): photometric redshift catalogue and target selection for spectroscopy
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <div onclick="toggleAuthors(this)" style="cursor: pointer;">
+                            <strong>
+                                <span class="author-short">L. E. Suelves, G. Kaur, I. Baldry, S. Bellstedt, M. Bilicki, B. Deshev, S. P. Driver, K. J. Duncan, W. A. Hellwing, M. Jarvis, et al.</span>
+                                <span class="author-full" style="display: none;">L. E. Suelves, G. Kaur, I. Baldry, S. Bellstedt, M. Bilicki, B. Deshev, S. P. Driver, K. J. Duncan, W. A. Hellwing, M. Jarvis, Z. R. Jones, J. Laur, J. Loveday, D. Pandey, S. Philipsborn, A. S. G. Robotham, E. N. Taylor, L. Tortorelli, T. Tuvikene, E. Tempel</span>
+                            </strong>
+                            <a class="author-toggle text-primary" style="text-decoration: none;"> (show all)</a>
+                        </div>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Logarithmic pooling of photometric redshift probability distributions from four complementary estimation techniques minimizes outliers and systematic errors, delivering over 98% completeness for target selection in the 4MOST WAVES survey. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Aims. The 4MOST WAVES survey will obtain a detailed and highly complete view of the Cosmic Web by delivering $\sim$2M galaxy spectra. The galaxies to be observed have to be pre-selected from a target catalogue. We produce the photometric redshift catalogue for WAVES and outline how the photometric redshifts were used for WAVES target selection. Methods. Based on the WAVES ugriZYJHK_s photometry, we derived photometric redshifts using four different methods: Scaled Flux Matching (SFM), Gaussian Processes (GPz), template fitting (TOPz) and Machine Learning based on XGBoost. We combined the output posteriors of these methods using logarithmic pooling. Results. We validate the photometric redshift (photo-z) measurements through DESI DR1 spectroscopic redshifts (spec-zs) within the WAVES magnitude limits. We show how the photo-zs have comparable quality in calibration/training and validation, and determine the combined method to be the most adequate for the target selection due to its lowest outlier fraction and scatter relative to the spec-zs. We describe the quality of the target selection in the validation data, obtaining a completeness of more than 98% in the Wide and Deep survey regions. The combination of photometric redshift posteriors allows the mitigation of systematic biases in individual methods and produces more accurate photometric redshift estimates than each individual method.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18367" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18367" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18367" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.4</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.02</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.GA</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">9. Milli-lensing and Cold Dark Matter (TNG) Subhaloes. II. Application to the &#34;Dragon Arc&#34; transient images
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Evencio Mediavilla, Felix M. Heinze, Giulia Despali, Luca Teodori, Jorge Martín Camalich</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Realistic, compact subhalo mass profiles from cosmological simulations reveal that milli-lensing by cold dark matter subhaloes, intra-cluster stars, or their combination can reproduce the observed transient-image offsets in the Abell 370 Dragon Arc with an estimated lens mass fraction near 2%. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">The existence of subhaloes and their properties are crucial predictions of cosmological models. Gravitational milli-lensing can allow the detection and study of a population of subhaloes. Previous studies of the distribution of transient-image offsets relative to the critical curve in the Dragon Arc have reported inconsistencies with the hypothesis of micro- or milli-lensing by stars or Cold Dark Matter (CDM) subhaloes in the lens cluster, Abell 370. Those studies, however, are based on analytical subhalo density profiles of low lensing efficiency. We demonstrate that numerical density profiles inferred from cosmological simulations can be compact enough to produce observable effects in the Dragon Arc. Here we combine numerical IllustrisTNG subhalo mass profiles with high S/N probability distributions of magnification derived from microlensing magnification maps, to study the hypothesis of milli-lensing by subhaloes in the lens cluster. We find that CDM subhaloes spanning a range of compactness, stars in the cluster, or a mixed population of both can reproduce the overall skewness and width of the observed distribution of transient-image offsets from the critical curve. We consider mass fractions in stars and/or subhaloes, $0.001\lesssim α\lesssim 0.04$, consistent with the predictions by TNG simulations. The best fit to the offset histogram, either for subhaloes or stars, gives a mass fraction in milli- or micro-lenses of $α\sim 0.02$ with confidence interval $0.007\lesssimα\lesssim0.038$ at 90\% C.L. in the case of the subhaloes (in the case of stars, only a lower level $α\gtrsim 0.008$ at 90\% C.L. is determined).</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18865" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18865" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18865" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.4</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.94</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.CO</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmic shear, weak lensing, cosmological inference / galaxy clustering, weak lensing, galaxy bias</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">10. Edelweiss: reversible-jump sampling of LISA Galactic binaries with learned residual-conditioned proposals
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Michele Vallisneri</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Coupling a residual-conditioned normalizing flow proposal with analytical marginalization over linear parameters enables the Edelweiss trans-dimensional sampler to efficiently characterize overlapping Galactic binaries in LISA data without relying on external search seeds. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">The Laser Interferometer Space Antenna will resolve thousands of Galactic binaries. Many will overlap in frequency, and their number in any band is not known in advance. Reversible-jump samplers infer that number jointly with the correlated source parameters, but their birth proposals are inefficient; some codes must be seeded by a separate search. I present Edelweiss, a sampler that draws new sources from a simple normalizing flow trained once on single-source simulations and conditioned on the current residual. The flow proposes frequency and sky position, while the four parameters that enter the signal linearly are drawn from their conditional posterior; Metropolis-Hastings acceptance with the full likelihood corrects for flow and quadrature errors, so the chain samples the exact posterior. In a laptop-scale proof of principle with up to six binaries near 1 mHz, Edelweiss reproduces Bayes factors computed by direct integration and an independent Hamiltonian Monte Carlo reference. It finds all sources without a preliminary search and explores competing configurations of strongly overlapping sources; in a two-source benchmark it yields a thousand effective samples in a minute on a GPU and in half an hour on a laptop CPU. Extended to the full LISA band and to unknown noise, Edelweiss could provide a stand-alone analysis of Galactic binaries; alternatively, its proposal could assist the trans-dimensional samplers of existing pipelines.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17535" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17535" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17535" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.4</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.94</span>
+                        
+                            <span class="badge bg-secondary">gr-qc</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">11. Probing dissipative effects in cosmological phase transitions with space-based gravitational-wave detectors
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Hansong Zhang, Qingyuan Liang, Sihao Xiao, Yang Xiao, Huai-Ke Guo</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Dissipative damping in early-universe phase transitions suppresses high-frequency gravitational-wave power and heightens degeneracies with Galactic binary foregrounds, substantially elevating the signal-to-noise threshold required for signal identification with space-based interferometers like Taiji. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Gravitational waves from first-order phase transitions (PTs) in the early Universe are natural targets for space-based detectors. Dissipative effects can suppress the high-frequency part of the standard sound-wave spectrum. We introduce a dissipation scale $f_{\rm silk}$ to characterize the strength of this effect. We investigate how dissipation affects the detectability of PT signals with Taiji and under what conditions the dissipative spectrum can be distinguished from the standard sound-wave spectrum. We use simulated Taiji data incorporating realistic instrumental noise, a Galactic double-white-dwarf (DWD) foreground, and an extragalactic compact-binary background. In our Bayesian analysis, strong parameter degeneracies lead to complex posterior distributions and substantial variations in the estimated Bayesian evidence across independent sampling runs. We therefore use frequentist profile-likelihood tests calibrated with mock data. Detecting a PT signal is particularly challenging when the peak frequency of the standard PT spectrum lies near the DWD turnover, where dissipation can further enhance the degeneracy between the two spectra and increase the signal-to-noise ratio (SNR) required for detection. For a PT peak frequency of 1.13 mHz, the required SNR in ideal data rises from about 27 in the weak-dissipation limit to about 147 when $f_{\rm silk} = 1.73$ mHz. For sufficiently strong PT signals, the two PT spectra are generally easier to distinguish at intermediate values of $f_{\rm silk}$. However, at certain values, the dissipative spectrum closely resembles a standard PT spectrum with a lower amplitude and shifted peak, producing sharp drops in detection probability. These results demonstrate Taiji&#39;s potential to detect dissipative features in PT spectra. Accounting for them is important for detecting PT signals and may help reveal the underlying new physics.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18791" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18791" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18791" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">gr-qc</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">12. DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Zhaoning Zhang, Jiahui Wang, Zhongxing Li, Peng Qiao, Libo Zhang</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Treating structural pruning as a 0-bit quantization choice within a shared proxy-loss budget and solving the allocation with dynamic programming enables effective ultra-low-bitwidth compression of Mixture-of-Experts models without catastrophic accuracy loss. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">The massive parameter count of Mixture-of-Experts (MoE) models makes compression essential, yet existing methods either treat quantization and pruning as disjoint objectives or unify them through weight-space surrogates that break down under rotation and vector quantization, causing catastrophic accuracy degradation. At ultra-low bit widths, which units to prune and how many bits the remaining units receive are one allocation question, not two. Pruning has no independent identity because its cost is a reconstruction error like any other: the error of replacing a unit&#39;s weights with zero. We propose DartMoQP, a unified mixed-precision quantization and structured pruning framework at micro-expert granularity: 0-bit enters the candidate set as a regular bitwidth priced in the same proxy-loss space as quantization, and an exact dynamic program allocates the bit budget across micro-experts. The 0-bit price can be measured directly by zeroing or extrapolated from an approximation of the quantization loss; the framework is robust to this choice. Further designs include quantizer-matched sensitivity metrics; as a side benefit, mixed-precision allocation reduces seed-induced PPL variation under TurboQuant&#39;s random rotation. Evaluated on five MoE models across 0.5-3 bpw (raw weight bits), DartMoQP achieves state-of-the-art performance; at 1 bpw, average downstream task scores rise from 0.30+ to 0.50+ on multiple models. Code is available at https://github.com/zzningxp/DartMoQ</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18252" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18252" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18252" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">13. SPIFFY-MCMC: Speed-Partitioned InFerence with Fidelity laYers for MCMC
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Haoyu Sang, Harini Venkatesan, Christian R. Shelton, Simeon Bird, Helena Garcia Escudero</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Unifying multi-fidelity approximations with fast-slow parameter splitting accelerates Bayesian posterior sampling by simultaneously exploiting cheap lower-fidelity models and the low marginal cost of nuisance parameter updates. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Markov chain Monte Carlo (MCMC) methods are widely used to draw samples from complex probability distributions when direct analytical solutions are infeasible. Multi-fidelity MCMC methods accelerate inference by exploiting cheap, low fidelity approximations to more quickly explore the sample space. Fast-slow methods accelerate inference by partitioning variables into slow and fast sets, exploiting the fact that updates to the fast parameters are computationally faster. Treating both fidelity levels and fast-slow parameters as exploitable resources, we introduce SPIFFY-MCMC, which gets the best of both worlds: It inherits the mixing gains of multi-fidelity approximation while also exploiting the low marginal cost of forward-model-free nuisance parameters. Experimental results show that SPIFFY-MCMC outperforms both of these approaches across Gaussian process regression and two different scientific domains: cosmology and seismology. We also prove rigorous theoretical guarantees including convergence rates and a cost-optimal oversampling schedule that motivates the power-law used in practice.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17898" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17898" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17898" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">14. Sign-switching Dark Energy via Matter-Gravity Coupling
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Hrishikesh Chakrabarty, Yen Chin Ong</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Analysis of continuous sign-switching dark energy within non-minimally coupled matter-gravity theories demonstrates observational viability against baseline cosmological models while revealing that the detection of a sign switch is contingent on how field equations are decomposed. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">We investigate continuous sign-switching dark energy in a theory with non-trivial matter-gravity coupling in the Markov-Mukhanov framework. We introduce two kinds of models: one with a sign change in the running cosmological term in the modified gravity theory, and one in the effective dark-energy density reconstructed in general relativity (GR). The construction in the Markov-Mukhanov framework is based on two assumptions: matter and gravity are non-minimally coupled, and a characteristic sign-switching scale exists at energy densities higher than the present-day matter density. Within this framework, we introduce three phenomenological models incorporating intermediate-scale corrections around the sign-switching scale. We investigate their cosmological properties, including the effective equation of state, the occurrence of possible singularities, the background expansion history, and the associated cosmographic parameters. We subsequently confront the models with cosmological observations through Bayesian parameter estimation, deriving constraints on the sign-switching scale and examining how well the sharpness of the transition can be constrained. Finally, we assess the observational viability of the proposed models by comparing their performance with that of a baseline $Λ$CDM model. We also show that even the occurrence of a sign switch in dark energy can depend on how the field equations of the same gravitational theory are decomposed, raising the question of what sign-switching dark energy means observationally.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18028" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18028" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18028" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">gr-qc</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">15. Management-Driven AI Agent Teams for Accelerating Computational Engineering Research
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Zehao Ye, Xinghui Tao, Maziyar Bahri, Huamei Zhu, Qian Zhang, Brian Sheil, Jelena Ninic</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Coordinated teams of large language model agents operating under structured management rules can autonomously formulate, refine, and optimize algorithms for complex multi-physics engineering problems, outperforming human-crafted pipelines at low monetary cost. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Computational engineering problems are often multi-physics and described by data from several sensing and interpretation methods. Finding a method for such a problem is an optimisation over a large space of methods and still relies on expert judgement and manual experimentation. This exploratory study investigates how teams of large language model (LLM) agents can be organised and managed to accelerate method development. The proposed framework has three nested loops for hyper-parameter tuning, method development and research management. Specialised agents propose, implement and review candidate methods, and a manager turns research-management models into decision rules for choosing research directions, allocating computation and stopping. Given only a task package that defines the problem, metric, data and constraints, one frozen framework outperformed recent expert methods on three problem types without human intervention, at an average LLM cost of US$57 per run. Validation mean intersection over union on one-shot seepage segmentation rose from 84.67% to 88.5--90.4%, the test structural similarity of an image-to-image surrogate for ground-penetrating radar forward modelling from 0.906 to 0.950, and the median errors of a physics-informed neural network for tunnel linings fell by factors of 20-42 on finite-element cases. Against a plain LLM manager sharing its agents, the structured manager beat the expert pipeline in every run with 23% fewer tokens and fewer candidates at plateaus. This suggests that once a problem is stated as a task package, an agent team can take over much of method development, letting engineers concentrate on the problem itself. Code is available at https://github.com/zxy239/AgentTeams4Eng.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18238" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18238" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18238" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">16. Numerical relativity surrogate for gravitational waveforms from eccentric nonspinning black hole binaries
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <div onclick="toggleAuthors(this)" style="cursor: pointer;">
+                            <strong>
+                                <span class="author-short">Adhrit Ravichandran, Peter James Nee, Tousif Islam, Keefe Mitman, Scott E. Field, Vijay Varma, Michael Boyle, Andrea Ceja, Lawrence E. Kidder, Prayush Kumar, et al.</span>
+                                <span class="author-full" style="display: none;">Adhrit Ravichandran, Peter James Nee, Tousif Islam, Keefe Mitman, Scott E. Field, Vijay Varma, Michael Boyle, Andrea Ceja, Lawrence E. Kidder, Prayush Kumar, Marlo Morales, Harald P. Pfeiffer, Antoni Ramos-Buades, Katie Rink, Hannes R Rütter, Mark A. Scheel, Md Arif Shaikh, Daniel Tellez</span>
+                            </strong>
+                            <a class="author-toggle text-primary" style="text-decoration: none;"> (show all)</a>
+                        </div>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Employing a radial-phase domain formulation allows the construction of an accurate numerical-relativity surrogate model that captures dominant and higher-order gravitational-wave modes for eccentric, nonspinning compact binary coalescences. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Eccentric compact binaries are expected to contribute to gravitational-wave observations by LIGO/Virgo/KAGRA and the future LISA mission, motivating fast and accurate waveform models. Yet eccentricity introduces oscillations on the orbital timescale that complicate traditional time-domain surrogate modeling. Recent work has shown that modeling the inspiral in the radial-phase domain aligns these oscillations across the parameter space, making the waveforms amenable to traditional surrogate modeling strategies. We utilize this new modeling technique to model the higher-order modes $(2,\pm1)$, $(2,0)$, $(3,\pm3)$, $(3,\pm2)$, $(3,\pm1)$, $(3,0)$, $(4,\pm4)$, $(4,\pm3)$, $(4,\pm2)$, $(5,\pm5)$, $(5,\pm4)$ for nonspinning eccentric binaries with mass ratios $q\leq4$ and eccentricities $\lesssim0.33$, where eccentricity is measured at $t=-3000M$ relative to peak amplitude and $M$ is the total mass. The training set for this model consists of $168$ numerical relativity simulations, augmented with $101$ duplications to enforce periodicity in the mean anomaly and to improve performance in the quasicircular limit. We also improve the accuracy of the dominant $(2,2)$ mode compared to previous eccentric surrogates. We find that this approach naturally carries over to the higher-order modes and that the surrogate model NRSurE_q4NoSpin faithfully reproduces the underlying numerical relativity waveforms, with maximum mismatches of $2.84 \times 10^{-4}$ and median mismatches of $8.13 \times 10^{-6}$ across the parameter space. The NRSurE_q4NoSpin surrogate and the techniques used to build it paves the way for high-accuracy parameter estimation with eccentric models, leading to improved astrophysical inference and tests of general relativity.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18088" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18088" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18088" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">gr-qc</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">17. Learning Instrumental Noise Profiles in Signal-confusion Scenarios for Space-based Gravitational-wave Detectors
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Dingkai Zhang, He Wang</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Combining conditional normalizing flows, convolutional neural networks, and a modified Whittle likelihood enables unbiased instrumental-noise spectral estimation in millihertz gravitational-wave detectors despite severe contamination from millions of overlapping Galactic binaries. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Space-based gravitational-wave observations in the millihertz band will be signal dominated rather than noise dominated. Tens of millions of Galactic binaries overlap into a confusion foreground that contaminates instrumental-noise spectra and leaves no genuinely signal-free interval. We study instrumental-noise estimation with a simulated one-year Taiji data set containing approximately $4.5 \times 10^7$ Galactic binaries. A population-level conditional normalizing flow generates statistically fresh training populations, and a frequency-bin-shared convolutional network predicts their total foreground in TDI-2.0 A/E data. Overlap--discard inference supplies a full-band subtraction residual. We formulate its inference with a Whittle likelihood for the full complex A/E spectral covariance, including the unequal-arm cross-spectrum, together with a shared six-knot multiplicative spline for smooth residual-model mismatch. The retained validation gives $\log_{10} A_{\rm acc} = -14.535^{+0.011}_{-0.011}$ and $\log_{10} A_{\rm oms} = -11.105^{+0.011}_{-0.012}$, consistent with the injected values within about one standard deviation. The stored posterior corrections displayed here span 0.85--1.31, corresponding to smooth PSD adjustments of $-15\%$ to $+31\%$ that are propagated into the noise uncertainty.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17517" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17517" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17517" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">gr-qc</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">18. The QUBRICS Collection of the most luminous quasars at $2.5&lt;z\leq5$
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <div onclick="toggleAuthors(this)" style="cursor: pointer;">
+                            <strong>
+                                <span class="author-short">S. Cristiani, K. Boutsia, G. Calderone, F. Chiti Tegli, F. Guarneri, A. Grazian, M. Porru, K. Aroonrueang, G. Cupani, C. Feruglio, et al.</span>
+                                <span class="author-full" style="display: none;">S. Cristiani, K. Boutsia, G. Calderone, F. Chiti Tegli, F. Guarneri, A. Grazian, M. Porru, K. Aroonrueang, G. Cupani, C. Feruglio, F. Fontanot, R. Pallikkara, A. Travascio, A. Trost, V. D&#39;Odorico</span>
+                            </strong>
+                            <a class="author-toggle text-primary" style="text-decoration: none;"> (show all)</a>
+                        </div>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Multi-wavelength analysis of a wide-area sample of luminous quasars at redshifts between 2.5 and 5.0 establishes an unevolving bright-end luminosity function slope alongside steady radio-loud fractions and steep space-density declines at the highest redshifts. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">The most luminous quasars provide constraints on supermassive black hole growth and the evolution of the quasar luminosity function. Their study requires large-area samples with well-characterized completeness and multiwavelength information. We present the QUBRICS Collection of luminous quasars at $2.530$ deg. Absolute magnitudes were derived using survey-dependent passbands, and lensed systems were corrected for macro-magnification. The bright-end luminosity function was fitted directly to the unbinned $(M_{1450},z)$ distribution with an inhomogeneous Poisson likelihood. Radio properties combine RACS-mid and VLASS measurements; X-ray properties were derived from eRASS:3 detections and upper limits with censored statistics. The bright end is well described by a single slope $β=-3.84\pm0.09$ over $2.5&lt;z\leq5.0$, with no significant evolution. The global fit gives $\log_{10}Φ(M_{1450}=-28.1,z=3.5)=-8.715\pm0.014$ ($Φ$ in Mpc$^{-3}$ mag$^{-1}$), declining by a factor of about 3.3 from $z\simeq2.75$ to $z\simeq4.5$, with mild evolution up to $z\simeq3.5$ followed by a sharper decline. Nine strongly lensed systems are identified (raw fraction 0.85%). The radio-loud fraction is 7.37%, with no significant dependence on redshift, optical luminosity, or hemisphere. For radio-quiet quasars, the X-ray-UV relation has slope 0.61 and effective intrinsic dispersion of 0.25 dex. Radio-loud quasars are about three times stronger in X-rays at fixed UV luminosity. The QUBRICS Collection provides a reference sample of rare, luminous quasars at $2.5&lt;z\leq5.0$.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18884" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18884" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18884" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.01</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.CO</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmic shear, weak lensing, cosmological inference / galaxy clustering, weak lensing, galaxy bias</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">19. Beyond gravitational memory: observable impact of oscillatory null radiation
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Jann Zosso, David Maibach</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Oscillatory null radiation arising from asymptotic balance laws carries signal-to-noise ratios comparable to or exceeding standard displacement memory in massive binary coalescences, presenting an identifiable complementary probe of non-linear gravitational radiation with LISA. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">The asymptotic Bondi-Metzner-Sachs balance laws identify a nonlinear contribution to gravitational radiation sourced by the instantaneous null energy flux. This contribution contains more than the familiar nonlinear displacement-memory rise. Using massive black hole binaries observable with LISA as an example, we show that the oscillatory null radiation attains signal-to-noise ratios comparable to or greater than those of displacement memory across a broad region of the parameter space. We therefore argue that waveform models targeting gravitational memory must account for the complete nonlinear null radiation. At the same time, a claim of memory detection requires distinguishing the memory rise from its oscillatory null counterpart. Using a Fisher projection, we provide further evidence that, despite their common physical origin, the two contributions generally constitute distinguishable observational signatures. Our results thus open complementary prospects for probing the nonlinear nature of gravitational radiation beyond gravitational memory.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18854" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18854" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18854" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">gr-qc</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">20. Primordial Black Holes in Dark Dimensions: From Quantum Evaporation to Gravitational-Wave Signatures
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Waqas Ahmed, George K. Leontaris</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Evaluating primordial black holes within extra-dimensional dark-dimension scenarios links higher-dimensional gravitational scales and potential evaporation delays to observational constraints from early-universe relics, gamma-ray backgrounds, and scalar-induced gravitational waves. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Primordial black holes (PBHs) provide a rare setting in which short-distance gravity, early-universe cosmology, and gravitational-wave astronomy can be examined within a common framework. In dark-dimension scenarios, the compactification scale, Kaluza--Klein (KK) spectrum, and effective gravitational cutoff are linked to the same higher-dimensional construction. We review PBHs in $D=4+n$ dimensions, emphasizing five- and six-dimensional realizations. We first summarize compactification relations, KK thresholds, and the thermodynamics of static and rotating higher-dimensional black holes, including astrophysical bounds on the compactification radius. We then examine how the memory-burden effect, a hypothesized and not yet established quantum correction to Hawking evaporation, could prolong PBH lifetimes, confronting this possibility with diffuse gamma-ray and early-universe energy-injection limits. We discuss PBH formation and abundance, distinguishing survival to the present epoch from an allowed all-dark-matter window, and identify the mass range over which a four-dimensional formation history and a higher-dimensional black-hole description can be used together. We review the standard radiation-era mapping between the primordial curvature spectrum and scalar-induced gravitational waves (SIGWs), clarifying where the four-dimensional treatment remains a useful benchmark and where a higher-dimensional analysis is required. We compare illustrative PBH and gravitational-wave benchmarks with spectral-distortion limits, abundance arguments, pulsar-timing data, and future detector reach. Finally, we identify the main ingredients needed for a quantitative test of dark-dimension PBHs: a consistent formation history, an emission model incorporating brane and bulk channels, and a treatment of massive KK tensor modes.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18703" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18703" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18703" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">gr-qc</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">21. AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Weiying Zheng, Pengxin Guo, Zhiqi Yu, Jinkai Zheng, Mengting Liu, Liangqiong Qu</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Anatomy-Aware Federated Fine-Tuning cuts communication costs by over sixty percent in vision-language models by selectively gating, freezing, and rank-slicing parameters based on module-specific adaptation dynamics. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Federated fine-tuning offers a privacy-preserving way to adapt Vision-Language Models (VLMs), but its prohibitive communication overhead remains a pressing challenge. Existing communication-efficient FL methods treat parameter reduction as an isolated optimization problem, applying uniform compression or static selection rules that ignore the internal adaptation dynamics of VLMs. We challenge this view and ask: can federated communication be allocated according to which VLM modules are actually adapting, how important they are for downstream performance, and when their updates become redundant? To answer this question, we conduct an empirical study of federated VLM fine-tuning and reveal three consistent asymmetries: adaptation concentrates in deeper layers, attention value projections and FFN up-projections are more performance-critical, and LoRA A matrix stabilizes earlier than B matrix. Guided by these findings, we propose Anatomy-Aware Federated Fine-Tuning (AAFT), a communication-efficient framework that aligns communication with module-level adaptation dynamics. AAFT uses Dual-Factor Stability Gating to identify stable modules, Adaptive Asynchronous Freezing to stop synchronizing redundant updates, and Energy-Preserving Rank Slicing to remove unnecessary LoRA ranks while preserving dominant parameter energy. Experiments on comprehensive multimodal federated benchmarks show that AAFT reduces average communication overhead by 63% compared with full LoRA transmission, while matching or improving baseline performance.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18712" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18712" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18712" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">22. When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Guillaume Braun, Ichiro Hashimoto, Masaaki Imaizumi</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Theoretical analysis of spectral gradient descent demonstrates that row and spectral normalizations improve generalization when signals align with low-variance rows and columns, respectively, but can induce catastrophic overfitting along high-variance axes. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Spectral gradient descent (SpecGD), an idealized version of the Muon optimizer, promotes spectrally balanced updates. However, their row norms can remain highly unequal, allowing a few neurons to dominate the update. This has motivated the addition of row normalization after polar decomposition, whose statistical consequences remain poorly understood. We investigate the effect of row normalization on SpecGD in a binary classification model with matrix-valued inputs, anisotropic noise, and corrupted labels. Comparing gradient descent and spectral gradient descent, with and without row normalization, we characterize the implicit biases of all four algorithms and derive effective signal-to-noise ratios that yield sufficient conditions for benign and catastrophic overfitting. Our results show that spectral normalization can improve generalization when the signal aligns with low-variance columns, whereas row normalization can be beneficial when the signal aligns with low-variance rows. Their combination can exploit both effects, but either normalization may also degrade generalization when the signal aligns with high-variance directions.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17944" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17944" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17944" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.3</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.93</span>
+                        
+                            <span class="badge bg-secondary">stat.ML</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">23. SCARF: Simulating clustered star formation in the early galaxies
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Yingtian Chen, Oleg Y. Gnedin, Hui Li, Vadim A. Semenov, Mark Gieles</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Cosmological zoom-in simulations reveal that the compact, bursty star-cluster formation observed in early galaxies is a natural consequence of gas-rich environments and energetic stellar feedback rather than an unusual mode of star formation. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">James Webb Space Telescope (JWST) observations of lensed galaxies at $z\gtrsim5$ have revealed compact, star cluster-like systems that host majority of the total star formation. Understanding their origin requires simulations that connect cluster growth to the quickly evolving galactic environment. In this work, we present the Simulating Clustered stAR Formation (SCARF) project, a suite of cosmological zoom-in hydrodynamical simulations with a detailed sub-grid model for star cluster formation. The ten simulated galaxies reach stellar masses of $10^{9-10}\,M_\odot$ by $z=5$, typical of JWST galaxies at this epoch, covering morphologies from thin disks to giant clumps. Their star formation rates (SFRs) measured on a timescale of 100-Myr reproduce the nearly linear star-forming main sequence. However, the SFR measured over 10-Myr is highly bursty: the scatter rises from about 0.2 dex at $M_\star=10^{10}\,M_\odot$ to about 1 dex at $M_\star=10^8\,M_\odot$. This burstiness reflects the rapid formation of massive clusters (age spread $\lesssim1$ Myr) and their strong feedback on the host galaxy interstellar medium. The resulting initial cluster mass function has a slope of $-2.13\pm0.07$, similar to young clusters in the local Universe and the high-$z$ massive clusters. We find that the cluster formation efficiency rises with the SFR surface density and saturates at around $50\%$, matching observations of both nearby and high-$z$ galaxies. These results suggest that the cluster-dominated star formation seen by JWST is a natural outcome of gas-rich environments in the early galaxies, not an exotic mode.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18904" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18904" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18904" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.GA</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmic shear, weak lensing, cosmological inference / galaxy clustering, weak lensing, galaxy bias</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">24. Planeswalkers: Grassmannian Learning for Parameter-Efficient Fine-Tuning
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Pawel Olszowiec, Michal Byra, Grzegorz Gruszczynski, Maciej Zelaszczyk, Michal P. Karpowicz, Neo Christopher Chung</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Framing parameter-efficient fine-tuning as a Grassmannian subspace reachability problem enables the design of Gain-Core Adapters, which efficiently perturb frozen subspaces to match full LoRA performance across diverse tasks. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Each task occupies its own region of weight space. A low-rank adapter searches for that region within a subspace of updates. A subspace fixed before training or a frozen output side can miss the region, while a freely learned output subspace (LoRA-FA) costs $nr$ numbers per layer. We formalize the question between these alternatives as a \emph{subspace reachability problem}: given a frozen output subspace, represented by a point on the Grassmannian, and a frozen input window, which updates can inexpensive perturbations of the fixed subspace reach and at what cost? We solve this problem for \emph{Grassmannian Gain-Core Adapters} (GGCA), $ΔW=\diag(d)BMA$, obtained by perturbing a frozen factor with a diagonal-plus-low-rank operator. The $n$ gains move $\im(B)$ along an orbit of the Grassmannian that has dimension $n-1$ in generic position, while a core $M$ chooses the map into the moved subspace. We characterize the reachable output factors, degrees of freedom, rank-one updates and the error outside the window that neither gains nor the core can remove. Our family of adapters contains VeRA and yields GGCA V1-V4 and Full GGCA. The parameter budget can be spent on a wide frozen window or on coupling within it. Across vision, language understanding, reasoning with models of up to 14B parameters and editing we investigate various trade-offs between different adapters. Those which move their output subspace and read a wide window are competitive with LoRA, while adapters with a narrow frozen window or a frozen output subspace perform worse.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17813" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17813" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17813" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">25. Stellar Ages from CIGALE SED Fits of High-z JWST Galaxies without a Cosmological Prior
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>M. Lopez-Corredoira, C. M. Gutierrez</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Circumventing cosmological age constraints during spectral energy distribution modeling reveals that several high-redshift galaxies appear older than the Universe, producing a combined 4.7-sigma tension with the standard model. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Our previous SED (Spectral Energy Distribution) fitting with our own codes for $z\gtrsim 6$ JWST galaxies indicated possible ages larger than the age of the Universe. Other analyses using public codes did not find this tension, but they cannot be used directly as cosmological tests because public codes are constrained to give ages compatible with the standard cosmology. Here we carry out SED fits with the CIGALE package. We use a trick to avoid the internal constraint on ages: converting the SED of galaxies into the equivalent $F_λ$ for a much lower redshift. From 21 galaxies, six of them give ages older than the Universe within 95\% CL, with a probability equal to $7\times 10^{-4}$ (equivalent to a 3.2$σ$ tension) in the oldest one. On weighted average for the 21 galaxies, the tension increases to 4.7$σ$.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18530" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18530" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18530" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.GA</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">26. MIDIS: Probing Little Red Dots at the Highest Redshifts
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <div onclick="toggleAuthors(this)" style="cursor: pointer;">
+                            <strong>
+                                <span class="author-short">Gaurav Senthil Kumar, Jens Melinder, Soumil Maulick, Göran Östlin, Monish A. Poojar, Pierluigi Rinaldi, Pablo G. Pérez-González, Victoria Bollo, Mahmoud Hamed, Kaj Grimstrup, et al.</span>
+                                <span class="author-full" style="display: none;">Gaurav Senthil Kumar, Jens Melinder, Soumil Maulick, Göran Östlin, Monish A. Poojar, Pierluigi Rinaldi, Pablo G. Pérez-González, Victoria Bollo, Mahmoud Hamed, Kaj Grimstrup, Laura Belling Fuglsang, Luis Colina, Almudena Alonso-Herrero, Santosh Harish, J. Álvarez-Márquez, Aayush Arya, Arjan Bik, Karina I. Caputi, Alejandro Crespo Gómez, Anjasha Gangopadhyay, Avinash Singh, Paul P. van der Werf, Fabian Walter</span>
+                            </strong>
+                            <a class="author-toggle text-primary" style="text-decoration: none;"> (show all)</a>
+                        </div>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Mid-infrared and near-infrared selections of Little Red Dots beyond redshift six reveal a persistent spatial density that strongly favors gas-obscured active galactic nuclei with intermediate-mass black holes over purely star-forming systems. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">JWST has revealed a population of compact sources in the early universe known as Little Red Dots (LRDs). Their V-shaped continua show features common to both active galactic nuclei (AGN) and non-AGN sources. The observed number density of LRDs declines sharply beyond $z=7$. Whether this decline is intrinsic or reflects limitations of NIRCam colour selection remains unclear. This work develops three redshift-optimised NIRCam-MIRI colour and compactness cuts to select LRDs at $z&gt;6$ across 7.6 square arcminutes of JADES and MIDIS/MIDIS-Red imaging. Three continuum models are fitted to the photometry using Prospector, representing star formation (SF), a dust-obscured AGN (DOA), and a gas-obscured AGN (GOA). The selection yields six LRDs at $6.3\leq z\leq8.5$. The adopted LRD templates satisfy the colour cuts out to $z=12$. Model comparison disfavours the SF model relative to the best-fitting AGN model for all six sources ($Δ\mathrm{BIC}&gt;9$). Four sources favour GOA over DOA, while the two models are degenerate for the remaining two. The UV luminosity function is flat across $-19\leq M_{\mathrm{UV}}\leq-17$ and is consistent with the UV-integrated number density. The number density integrated above the optical luminosity threshold shows little or no evolution over $6&lt;z&lt;10$ compared with NIRCam-only studies, reflecting MIRI&#39;s ability to recover LRDs. For all six sources, the GOA black hole mass estimates are 1-2 dex lower than both the DOA estimates and published single-epoch virial estimates. The GOA masses are consistent with electron-scattering-corrected estimates of $10^5$ to $10^7\,M_\odot$. The inferred cocoon radii are comparable to the characteristic sizes of broad-line regions in local AGN.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17552" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17552" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17552" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.GA</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmic shear, weak lensing, cosmological inference / galaxy clustering, weak lensing, galaxy bias</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">27. The Spitzer Hot Jupiter Phase Curve Population in the Context of a Large GCM Grid
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Brian Davenport, E. M. May, Thomas D. Kennedy, Emily Rauscher, Elize M. -R. Kempton, Kevin B. Stevenson, Jacob L. Bean, Megan Weiner Mansfield, Hayley Beltz</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Evaluating Spitzer thermal phase curves across thirty hot Jupiters reveals that three-dimensional circulation models capture general atmospheric patterns without exotic physics, though empirically measured metallicities do not consistently resolve persistent model-data mismatches. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Thermal phase curves serve as a powerful observational tool to characterize the global heat distribution of exoplanets, especially when applied to high signal-to-noise targets like hot Jupiters. Together with predictions from 3D general circulation models, they allow us to extract information on planets&#39; climates from a very simple measurement: flux versus time. However, a number of processes have competing or degenerate effects on a planet&#39;s flux, and so leveraging population studies allows us to start disentangling such effects. This is especially the case when we have both large datasets and large model grids together. We perform data reductions of phase curves with the Spitzer Space Telescope for 30 hot Jupiters, and for the first time compare the results with large sets of models across multiple GCMs. We find that the models can broadly describe hot Jupiters without need for including confounding physical processes. However, the additional complexities of real atmospheres serve as a significant challenge to making individual planet comparisons, both when applying large grids and personalized simulations. We show that, although metallicity serves as a key factor for the properties of model phase curves, using measured metallicities from observations does little to improve data-model fits. We also identify specific groups of planets whose phase curve measurables are not replicable by the GCMs regardless of parameter choices, as well as highlight key focus areas for moving forward in an era of increasingly precise phase-resolved observations.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18427" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18427" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18427" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.EP</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">28. IIT Patna at &#34;ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures&#34;
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <div onclick="toggleAuthors(this)" style="cursor: pointer;">
+                            <strong>
+                                <span class="author-short">Soumyajyoti Mohanta, Shresth Kasyap, Sasmit Shashwat, Aditya Sharma, Harsh Raj, Shobhit Raj, Neha Reddy Sabbidi, Ishika Gupta, Neetish Kumar, Utsav Kumar Nareti, et al.</span>
+                                <span class="author-full" style="display: none;">Soumyajyoti Mohanta, Shresth Kasyap, Sasmit Shashwat, Aditya Sharma, Harsh Raj, Shobhit Raj, Neha Reddy Sabbidi, Ishika Gupta, Neetish Kumar, Utsav Kumar Nareti, Saba Akram, Kumari Priya, Bibek Das, Chandranath Adak</span>
+                            </strong>
+                            <a class="author-toggle text-primary" style="text-decoration: none;"> (show all)</a>
+                        </div>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Benchmarking multimodal approaches for classifying materials science figures indicates that generative vision-language models with taxonomy prompting surpass discriminative and caption-augmented architectures. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Scientific publications in materials science rely extensively on compound figures composed of diverse sub-figure panels to communicate experimental data. Automated classification of these individual panels into a structured, domain-specific taxonomy is a foundational prerequisite for downstream scholarly document understanding tasks, including structured data extraction, knowledge graph population, and scientific visual question answering. This paper presents a unified comparative study of three vision-language methodologies for Task 1 (Classification) of the Sci-ImageMiner Competition at ICDAR 2026, focusing on Atomic Layer Deposition and Etching (ALD/E) literature. We investigate two distinct paradigms: a discriminative framework that fuses visual embeddings with figure-caption text embeddings via a learnable gating mechanism;and two generative conditional text generation frameworksthat adapt the VLMs. Within the generative paradigm, we compare a streamlined, purely visual taxonomy-prompting approach against a diagnostic-driven approach that takes panel-level caption text in the prompt. On the official evaluation test set, the discriminative framework achieves a micro F1 score of 0.72 the caption-guided generative framework achieves a micro F1 score of 0.73, and the taxonomy-prompted generative framework achieves a micro F1 score of 0.77.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17751" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17751" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17751" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">29. Micro-Level Inductive Bias Enables Macro-Level Learning of Neural Agent-Based Models
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Matteo Tusoni, Aldo Glielmo, Andrea Coletta, Nicholas Bishop, Novella Bartolini, Anisoara Calinescu, Michael Wooldridge</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Pretraining neural agent-based models on synthetic trajectories from simplified classical models introduces an effective inductive bias that resolves behavioral ambiguities when fitting to macroscopic aggregate data. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Agent-based models (ABMs) explain macroscopic dynamics through the behavior and interactions of individual agents. Classical ABMs rely on hand-designed behavioral rules; Neural ABMs replace them with flexible neural networks. This flexibility comes at a cost: when only aggregate observations are available, many distinct agent-level behaviors can reproduce the same macroscopic dynamics. To guide the choice among these behaviors, we introduce Micro-to-Macro (M2M), a two-stage framework for learning Neural ABMs from aggregate data. M2M first pretrains the neural behavioral rule on micro-level trajectories simulated by a classical ABM, and then fine-tunes the full model end-to-end on the observed macro-level dynamics. Crucially, the classical ABM does not need to be correctly specified. We show that macro-level calibration alone can under-identify agent behavior and that pretraining provides an inductive bias that selects among macro-compatible solutions. Fine-tuning corrects, to first order, the components of the pretrained policy&#39;s error that are observable through the aggregates. We give theoretical guarantees on the accuracy of the learned agent behavior. In our main experiments on Schelling segregation, Chiarella financial markets, and predator--prey models with deliberately misspecified pretraining rules, M2M achieves comparable or better macro-level predictive accuracy while recovering substantially more accurate agent-level behavior than macro-only training. These results show how misspecified classical ABMs can provide a useful inductive bias for learning flexible ABMs from aggregate observations.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18257" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18257" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18257" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">30. Distributional Reinforcement Learning via Bellman-Closed Statistics
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Juliet Bringas Miranda, Aur{é}lien Garivier, Olivier Capp{é}</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> A distributional reinforcement learning framework leverages Bellman-closed moments and maximum-entropy reconstruction to bypass intermediate projection steps, establishing tighter theoretical error bounds while matching baseline performance with minimal moment representations. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">We present a distributional reinforcement learning (DistRL) framework based on Bellman-closed moments, which propagates return distribution approximations without any intermediate projection step. For policy evaluation and planning, any distribution matching the moments computed by this approach satisfies a Wasserstein-1 ($W\_1$) error bound that improves by a factor $1/(1-γ)$ over existing DistRL methods. We further show that, with Maximum-Entropy reconstruction, a small number of moments already suffices to recover accurate return distributions, with guarantees in Kullback--Leibler divergence. For distributional policy evaluation with access to a simulator, we derive a minimax finite-sample $W\_1$ guarantee by controlling a weighted discrepancy between estimated and true Chebyshev moments. Finally, we combine the moment representation and Maximum-Entropy reconstruction in a new deep RL algorithm. Experiments on six DeepMind Control Suite tasks show that, with only 4~moments, it matches the performance of standard distributional baselines.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18265" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18265" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18265" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">stat.ML</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">31. HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> HarnessKG enhances large language model accuracy and transferability by adaptively optimizing external knowledge hypergraphs through an evolutionary search loop guided by empirical model evaluation. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM&#39;s performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model&#39;s average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.19018" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.19018" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.19018" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">32. MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Xi Fang, Chaozheng Huang</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> MolParser-2-Evo advances optical chemical structure recognition by iteratively mining complex figures from scientific literature to autonomously co-evolve molecular representations and training datasets for intricate stereochemical and Markush structures. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into machine-readable representations. MolParser has enabled large-scale, low-cost, and accurate end-to-end recognition of chemical structures in real-world literature, while E-SMILES has broadened the range of representable molecules and Markush structures. Nevertheless, substantial challenges remain at the boundaries of both representation and recognition. Complex stereochemical configurations often require interpretation beyond local atom--bond extraction, and intricate Markush structures can exceed the expressive capacity of existing representations. These cases also make training data increasingly difficult to annotate because conventional chemical drawing tools impose representational constraints, and tracing a source diagram does not necessarily recover its intended stereochemistry. We present MolParser-2-Evolving (abbreviated as MolParser-2-Evo), a self-evolving OCSR system that jointly advances molecular representation, training data, and recognition without additional human annotation. The system uses large-scale inference over scientific literature to identify challenging cases, guiding the evolution of E-SMILES and the iterative refinement of training data and models. This coupled process expands the space of encodable structures while improving recognition within it. MolParser-2-Evo aims to reduce reliance on manual annotation and drawing-tool development while advancing OCSR for complex stereochemical and Markush structures. API usage is documented on https://github.com/dptech-corp/MolParser#commercial-api.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18167" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18167" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18167" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">33. GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Yipeng Su, Yujie Yang, Yujiao Yang, Xiaojing Liu, Shihua Huang, Zhenzhong Wang</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> An optimal transport framework maps textual descriptions directly to atomic geometries, facilitating geometry-free inference that matches geometric deep learning accuracy while accelerating catalyst adsorption energy screening by over twelvefold. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Identifying the most stable configuration for a given adsorbate-catalyst system is crucial for catalyst design. Traditional methods rely on computationally expensive density functional theory computations. Although geometric deep learning has emerged as an efficient alternative, its high computational cost for processing complex 3D structures limits scalability in high-throughput screening. This work proposes an optimal transport-based framework that learns a mapping from textual descriptors to geometric structures, enabling geometry-free inference at test time for high-throughput screening. Specifically, we formulate the mapping between textual descriptor distributions and geometry distributions as an optimal transport problem. We propose a refined optimal transport approach that operates at both the group level and the sample level, enabling high-precision one-to-one mapping from textual descriptors to geometries. Once trained, our model predicts relaxed adsorption energies of configurations directly from textual descriptors alone, allowing rapid energy prediction across numerous candidate configurations and identifying the optimal one. On the initial structure-to-relaxed-energy task, the proposed method achieves comparable accuracy while being more than 12x faster than geometric models.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18044" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18044" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18044" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">34. FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Zhixin Guo, Hua Zhu, Qi Shi, Linqiang Ge, Bendian Nie, Yuanrui Zhao, Xiaohan Li</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> FATES provides an effective training-free multivariate time-series anomaly detection framework by aggregating multiscale statistical evidence from variance shifts, low-rank subspace residuals, and subsequence morphology without requiring model training or fine-tuning. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Multivariate time-series anomaly detection (TSAD) is important for monitoring complex systems, where anomalies may involve channel variability, cross-channel dependencies, or local temporal patterns. Training-based methods achieve strong performance but often require per-series optimization. Classical training-free detectors avoid this optimization but trail the strongest learning-based methods. We propose FATES, a training-free multi-scale evidence aggregation method for time-series anomaly detection. FATES scores windows using three reference-relative statistics, which we call witnesses: marginal variance deviation, the squared norm of each window&#39;s residual from a low-rank subspace estimated from reference windows, and subsequence-shape novelty. At each of four scales, FATES smooths and standardizes the witness responses, averages the two largest, and combines the scale scores using fixed weights. FATES requires neither per-series gradient optimization nor external pretraining. On the 180-series evaluation split of TSB-AD-M (17 source datasets), FATES achieves a five-seed mean VUS-PR of 0.4968, the highest among 25 methods. Paired per-series testing finds no statistically significant difference from training-based AxonAD. FATES&#39;s mean VUS-PR is 9.9% higher than ExCal&#39;s (0.4520), the strongest training-free baseline. This margin is descriptive because ExCal has no per-series results. The reported result uses transductive batch calibration. Cross-fitted reference-only calibration yields a lower score.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18093" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18093" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18093" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">35. Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Lixinran Tang, Wenxuan Zhou, Zhihao Qu, Shihong Hu, Baoliu Ye</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> PrismCache achieves calibration-free, ultra-low-bit key-value cache compression by factorizing inter-layer cache dependencies into static weight-derived mappings and lightweight dynamic activation corrections. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Key-value (KV) cache compression is essential for reducing the persistent memory footprint of long-context large language model inference. However, existing methods either suffer substantial quality degradation under extremely low-bit compression or rely on calibration data and predictor fitting. In this paper, we show that the exact dependency between adjacent-layer KV caches can be decomposed into a weight-derived static mapping and an activation-dependent dynamic mapping. Based on this insight, we propose PrismCache, a training-free predictive KV cache compression framework that separates these two components through the Weight-Derived Base Transform (WBT) and the Chunk-Level Correction (CLC). The WBT derives shared closed-form adjacent-layer predictors solely from model weights to capture the static component. These predictors remain fixed throughout inference. The CLC adapts WBT predictions to activation-dependent variations via a lightweight per-channel diagonal affine correction, while compressing the remaining prediction residuals to capture the dynamic component. Experiments under extremely low-bit settings show that PrismCache reduces WikiText-2 perplexity by about 17\% and improves LongBench scores by about 11\% on average compared with representative calibration-free baselines. Meanwhile, PrismCache achieves performance competitive with calibration-based baselines, while requiring neither calibration data nor predictor training.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18227" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18227" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18227" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">36. A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Dominik Budzki, Jakub Kowalski</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Employing a transformer architecture within a reinforcement learning framework allows collectible card game agents to effectively navigate vast action spaces and partial observability, outperforming prior neural approaches and rivaling search-based systems. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Collectible Card Games (CCGs) are challenging environments for Artificial Intelligence due to hidden information, stochastic card draws, large action spaces, and long-term strategic dependencies. This paper presents the reinforcement learning agent for CCG that employs a transformer-based architecture to reason over embedded representations of game states and legal actions. Our experimental domain is Scripts of Tribute, a computational framework used in the Tales of Tribute AI Competition, organized annually with the IEEE Conference on Games. Experimental results show that our agent outperforms previously published purely neural-network-based agent for this game, and achieves competitive performance against strong search-based agents. This indicates that transformer-based reinforcement learning is a promising direction for Tales of Tribute and similar CCG environments.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18784" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18784" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18784" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">37. Systematic Analysis of Universal Relations among Spin-Induced Multipole Moments and Tidal Deformabilities in Neutron Stars and Quark Stars
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Hayato Miyazono, Koutarou Kyutoku, Kent Yagi</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> A systematic analysis of 110 universal relations connecting higher-order tidal deformabilities and spin-induced multipole moments reveals tight, equation-of-state-insensitive dependencies that facilitate high-precision gravitational-wave parameter estimation. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Constraining the nuclear matter equation of state relies on estimating the leading-order, $\ell=2$ tidal deformability from binary-neutron-star gravitational-wave observations, where $\ell$ denotes the multipole order. Fully exploiting the sensitivity of future detectors will require incorporating higher-order tidal deformabilities, such as $\ell=3$ and $4$, as well as spin-induced multipole moments beyond the quadrupole into template waveforms. These additional parameters can be efficiently modeled using equation-of-state-insensitive universal relations, which express them as functions of other parameters. In this study, we systematically derive 110 universal relations among 11 parameters, including leading and higher-order electric- and magnetic-type spin-induced multipole moments and tidal deformabilities, for four hadronic and three quark equations of state. The maximum fractional difference due to the equation-of-state variations is only $1\%$--$2\%$ for some of these relations. We find that diagonal relations, i.e., relations between two quantities of the same $\ell$, are frequently the more universal ones. To support numerical results obtained in full general relativity and with tabulated equations of state, we derive analytic expressions for spin-induced multipole moments and tidal deformabilities in the Newtonian limit of the generalized Tolman model. These analytic results reproduce the overall trends of numerical results, at least for the range of $\ell$ relevant to foreseeable astrophysical applications. The universal relations derived here will be useful for accurate parameter estimation in future gravitational-wave data analysis.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18223" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18223" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18223" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">gr-qc</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">38. The Cluster Evolutionary Reference Ensemble at Low-$z$ (CEREAL) Sample of Galaxy Clusters II: Thermodynamic Profiles and Cool Core Properties
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Laurel White, Michael McDonald, Julie Hlavacek-Larrondo, Taweewat Somboonpanyakul</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Spacially resolved thermodynamic profiling of 168 local galaxy clusters demonstrates that cool-core prevalence is independent of halo mass and predominantly isothermal, while confirming departures from self-similar pressure scaling at intermediate radii. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Following a recent morphological study of the Cluster Evolutionary Reference Ensemble At Low-z (CEREAL) sample, we conduct a comprehensive thermodynamic analysis of galaxy clusters in the local Universe. CEREAL comprises 168 low-redshift ($z\sim0.15$) Planck-selected clusters observed by Chandra. The well-understood selection function identifies the descendants of high-$z$ progenitors discovered using contemporary Sunyaev-Zel&#39;dovich surveys, allowing CEREAL to anchor evolutionary studies of cluster properties. Here, we use spatially-resolved spectroscopy from Chandra to model radially-dependent density and temperature profiles for all CEREAL clusters. From these, we derive entropy and pressure profiles. We calculate robust cool-core fractions using a central entropy cut of $K_0&lt;30$ keV cm$^2$, finding values of $0.12^{+0.03}_{-0.03}$ for high-mass (4.5-10$\times 10^{14} M_\odot$) clusters and $0.20^{+0.06}_{-0.05}$ for low-mass (2-4.5$\times 10^{14} M_\odot$) clusters. We find no evidence for a trend in the cool-core fraction with mass, in contrast to simulations like Magneticum and IllustrisTNG, which find more cool-cores in group-mass halos than in clusters. We compare various metrics used to delineate cool-core systems, providing a framework for converting between several different cool-core indicators. We present &#39;&#39;universal&#39;&#39; cluster temperature and pressure profiles for a well-selected cluster population. We find average profiles that largely agree between the low-mass and high-mass systems as well as with those published previously, with the caveat that the median CEREAL system has an isothermal core, rather than a cool core (as is often found in X-ray-selected samples). Finally, we test the pressure profiles for self-similar mass dependence, finding that self-similarity is violated at intermediate radii, consistent with previous works.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17526" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17526" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17526" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.CO</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">39. Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Gennaro Gala, Johannes C. Thiele, Xin Wang</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Geometric properties of the local pretraining loss landscape, rather than the scalar pretraining loss alone, reliably forecast downstream performance variations in language models undergoing instruction tuning and quantization. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Scaling laws reliably predict pretraining loss of large language models (LLMs). But before deployment, they are often subject to post-training alignment and quantization, which is known to introduce substantial drifts in parameter space, leading to high variability in downstream task performances uncorrelated with the drifted pretraining loss. This makes the outcome of model quantization after post-training alignment highly unpredictable in practice, regressing from predictable scaling back to repetitive trial-and-error. Here we ask whether measurements of pretraining loss contained extra information about how well instruction-tuned and quantized LLMs would perform in downstream tasks. By means of a systematic empirical study, we show that, though the pretraining loss value itself does not explain downstream task performances, the local loss landscape, to a notably high degree, does. Our findings suggest the existence of implicit, yet easy-to-measure, higher-order pretraining loss landscape features that predict downstream task performance of post-training optimized and quantized LLMs within a model family.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18699" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18699" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18699" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">40. Agentic Artificial Intelligence for Distributed Large Multimodal Models
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Zhuoyu Yao, Dong Yang, Yue Wang, Yingshu Li, Zhipeng Cai</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Coordinating edge-deployed large multimodal models with distributed agentic reinforcement learning addresses critical computational, memory, and networking bottlenecks across dynamic Internet of Things environments. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">The growing demand for AI assistants in Internet of Things systems is driving large multimodal models (LMMs) from the cloud to the network edge for low-latency, trustworthy, and personalized services. However, current LMM-based agents are not yet ready for such services, as their fixed, single-round workflows lack self-reflection and cannot optimize solutions in dynamic environments. Moreover, the largely increased number of model parameters, expanding key-value cache, and high-dimensional multimodal inputs of LMMs create computing, memory, and communication bottlenecks over resource-constrained networks. This article reviews the existing and potential solutions and technical challenges of edge LMM deployment and presents agentic reinforcement learning (RL) as a controller for accelerating LMM learning and inference. Through perception, reasoning, planning, memory, and self-reflection, distributed agentic RL who can learn from the outcomes of its own decisions, jointly coordinates multimodal encoding, model deployment, communication design, resource allocation, and task scheduling over dynamic, multi-agent, heterogeneous networks. We first introduce edge LMMs, next review the key deployment issues, then investigate agentic RL control schemes for improving LMMs and supporting their distributed implementation, and finally outline open challenges and future research opportunities.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18534" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18534" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18534" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">41. Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Adam Mastalerz, Tomasz Skowron, Arkadiusz Czerwiński, Adam Domański, Jakub Szyguła</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Weight-Space Programming enables large language model agents to autonomously diagnose and repair representation defects in trained neural networks via direct weight edits, achieving retraining-level performance improvements in milliseconds without gradient updates. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Weight-Space Programming (WSP) is a new method in which a large language model (LLM) reads the weights of a trained network and edits them directly, without gradients or a training loop. This study applies WSP to the input representation of text classifiers. The test case is the identification of silent security patches. Through the open framework Scalpel, an LLM agent (claude-fable-5-2) gets read and write access to the weights of 12 trained security-patch classifiers. The agent gets no hint about possible defects. It analyses the models, finds a defect and repairs it by direct weight edits. The defect is in the input representation: in word-level embedding tables, the rows of tokens that do not occur in the training data keep their random initial values. Each edit is accepted only if a metric on separate data does not decrease. The final result is measured once, on a sealed test part. The repair increases F1 by up to 2.3 points. No gain is found for sub-word or pre-trained representations. In 50 newly trained Transformer models, F1 increases in all models by 0.93 points on average. Each doubling of the attention heads decreases the gain by 0.18 points. A fixed edit gives the same F1 as retraining with an UNK token, in milliseconds on a CPU. Thus, WSP can repair trained networks without retraining. However, the input representation and the attention architecture set the limit of the repair.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17823" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17823" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17823" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">42. SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Chengshuo Du, Meizhi Yu, Wenxuan Zhong, Ping Ma, Cheng Meng</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Semi-Relaxed Optimal Transport offers an interaction-aware data selection strategy that identifies diverse, high-coverage instruction subsets by enforcing full target distribution matching while relaxing source marginal constraints. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Instruction tuning is essential for adapting Large Language Models (LLMs), yet large heterogeneous instruction pools often contain irrelevant and redundant samples for a given target task. Existing influence-based selection methods score each source example independently, which can over-select redundant high-similarity samples, while recent optimal transport (OT) approaches use distribution matching but still construct subsets through greedy selection and nearest-neighbor approximations. In this paper, we propose Semi-Relaxed Optimal Transport (SROT) for targeted instruction data selection. SROT is an asymmetric OT formulation that enforces full coverage of the target distribution while relaxing the source marginal through an upper-bound constraint. The resulting coupling induces source selection weights through global competition among samples, providing an interaction-aware alternative to additive scoring and local greedy construction. We instantiate an efficient Bregman proximal solver and provide theoretical guarantees covering algorithmic convergence, a regret bound for Top-$k$ rounding, and the effect of SROT matching on target-gradient descent. Experiments show that SROT selects subsets with substantially lower redundancy and higher coverage than strong baselines while achieving improved downstream performance across diverse tasks and backbones.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18543" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18543" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18543" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">43. PoSE: Complementary Predictive and Structural Energies for Time Series Anomaly Detection
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Manikandan Ravikiran, Aditi Gautam</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> By pairing predictive energy metrics with multiscale window statistical deviations, Point and Shape Evidence prevents persistent time-series anomalies from escaping detection through forecaster adaptation. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">When a persistent anomaly enters a forecaster&#39;s input context, the forecast can begin to follow it, reducing the prediction error used to detect it. We introduce Point and Shape Evidence (PoSE), a source-fitted detector that combines predictive energy with deviations in multiscale window statistics. We characterize how much predictive energy can remain under bounded forecast adaptation and identify a component that forecast changes cannot cancel. Across three frozen forecasting foundation models, PoSE improves the precision--recall volume under the surface from 0.29--0.30 to 0.38--0.39 on TSB-AD-U and average precision from 0.18--0.20 to approximately 0.34 on EasyTSAD, relative to plain forecast error. On EasyTSAD, PoSE with Chronos-2 also improves average precision by 0.062 over a forecaster-free structural baseline. Multivariate results are mixed, and PoSE requires a clean target history for normalization.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18552" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18552" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18552" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">stat.ML</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">44. Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Yuwen Long, Yin Xia</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Anchor-based Factor Alignment for Transfer Learning aligns latent factor representations across heterogeneous multi-source datasets using anchor features, establishing finite-sample prediction error bounds and enhancing target task learning under severe label scarcity. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">We study transfer learning under multi-source factor models in which high-dimensional covariates may differ in both dimension and meaning across datasets. Although the underlying factors may share a common coordinate system, their separately estimated counterparts generally do not, which can hinder the learning of a shared nonlinear representation. We propose \textbf{A}nchor-based \textbf{F}actor \textbf{A}lignment for \textbf{T}ransfer \textbf{L}earning (AFA-TL). Using anchor features whose loadings are approximately shared across datasets, we align factors estimated by principal component analysis while correcting sparse loading deviations. We then use deep ReLU networks to learn a shared nonlinear representation from the aligned source factors and combine it with the aligned target factors to predict responses when target labels are scarce. We establish uniform bounds on alignment error relative to a common invertible transformation and show that unaligned factors can incur persistent approximation error within the shared representation model, even with unlimited source labels. Under source diversity and distributional coverage conditions, we derive non-asymptotic bounds on target prediction error and obtain explicit convergence rates under hierarchical composition regularity. These rates identify conditions under which source data yield a better convergence bound than target-only learning. We further establish matching minimax bounds up to logarithmic factors in a shared-signal model. Simulations demonstrate improvements in factor alignment and target prediction, while an application to the Communities and Crime data illustrates the benefits of AFA-TL with limited target labels.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17949" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17949" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17949" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">stat.ML</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">45. ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Jinyu Li, Chenhao Hu, Hao Fang, Bin Chen, Shu-Tao Xia</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> ActiViM balances memory retention and computational cost in long-horizon agents by maintaining compact working summaries while offloading detailed interaction histories to an on-demand external visual archive trained via reinforcement learning. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Long-horizon agents need to retain evidence from earlier interactions for later decisions while limiting the cost of repeatedly processing their growing history. Optical memory offers a compact visual representation of this history, but existing pipelines rely on prescribed compression schedules. We introduce ActiViM, an active visual-memory framework that aligns memory use with task progress. ActiViM retains summaries and an archive directory in working context while preserving source details in external visual archives. This separation lets the agent choose when to remove selected history from its input and when to read its details again. After dual-role SFT, online GRPO jointly trains the agent and compressor. It uses task success and cumulative token cost over complete trajectories to capture how memory decisions affect later inputs. Experiments across five benchmarks on Qwen3.5-4B and Qwen3.5-9B show that ActiViM improves task accuracy while reducing cumulative token use and prefix-reuse FLOPs.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18158" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18158" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18158" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">46. Kernel Dispersing Diffusion Sampling
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Sunkyung Lee, Heejin Kim, Sooyeon Kim, Weonyoung Joo</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Kernel Dispersing Diffusion Sampling integrates particle-based density approximation into a time-dependent Wasserstein gradient flow framework, enhancing mode coverage and sample diversity under restricted generation budgets. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Deep generative models have achieved significant success in sample generation. In particular, diffusion models learn the Stein score of the perturbed data distribution at each noise level through denoising score matching and use the learned scores to generate high-quality samples. While diffusion models are known for their ability to generate diverse samples, independent sampling may yield incomplete coverage of the target modes under a limited sampling budget. This limitation motivates the use of particle-based density estimation, which aims to approximate the target density with a finite set of dispersed particles that evolve under a kernelized approximation of a probability flow. We propose Kernel Dispersing Diffusion Sampling (KDDS), which integrates particle-based density approximation into diffusion sampling through a time-dependent Wasserstein gradient flow formulation. By approximating the probability flow direction in a reproducing kernel Hilbert space, the proposed KDDS derives kernel-based particle interactions to improve sample-efficient diversity. By combining the advantages of both approaches, the proposed method can generate diverse high-fidelity samples under limited sampling budgets. Experiments on synthetic examples demonstrate that the kernel-dispersed samples efficiently represent the target distributions. Furthermore, unconditional and conditional image generation experiments validate the efficacy of the proposed method in practical image generation settings.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18414" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18414" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18414" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">stat.ML</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">47. Boosting Top-to-charm Higgs decays with Manifold Learning
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Amandip De, Amit Chakraborty</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> Projecting high-dimensional jet substructure and displaced-track observables into low-dimensional manifolds using UMAP and t-SNE enables robust discrimination and stringent branching ratio constraints for rare flavor-changing neutral current top quark decays. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Flavor-changing neutral currents (FCNCs) serve as a sensitive probe of physics beyond the Standard Model, though heavily suppressed rates make them difficult to isolate at the LHC. We introduce a predominantly unsupervised machine-learning framework to search for the rare FCNC decay $t\to cH$ (with $H\to b\bar b$) using high-dimensional jet substructure and displaced-track observables. Our approach integrates nonlinear dimensionality reduction, specifically $t$-distributed stochastic neighbour embedding (t-SNE) and uniform manifold approximation and projection (UMAP), with supervised classification and unsupervised clustering. Using observables capturing jet substructure, heavy-flavor content, displaced tracks, secondary vertices, and energy correlations, we project the event space into a two-dimensional embedding. Despite this aggressive reduction, the low-dimensional representations preserve substantial signal-to-background discrimination; a LightGBM classifier trained solely on the two-dimensional coordinates reaches AUC scores of roughly 0.90 for t-SNE and 0.94 for UMAP. We further examine the geometric structure of these embeddings through clustering and feature-association analyses to pinpoint signal-enriched regions. Ultimately, our results indicate that the High-Luminosity LHC can exclude branching ratios for this rare top-to-charm-plus-Higgs decay down to approximately 0.01%.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18268" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18268" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18268" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">hep-ph</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">48. A Meta Framework for Passive Learning
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Jan Corazza, Daniil Kaminskyi, Martin Zimmermann, Daniel Neider</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> A unified meta-framework demonstrates that diverse passive grammatical inference tasks reduce to Boolean satisfiability formulations, systematically connecting the complexity of a formal model&#39;s word problem to its passive learning upper bounds. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Passive learning, a type of grammatical inference, plays a prominent role in artificial intelligence, with applications ranging from synthesizing Linear Temporal Logic specifications for explainable AI to inferring deterministic finite automata that capture temporally extended reward signals in reinforcement learning. Although algorithms for learning these models were largely developed in isolation and differ substantially, we show that they share a common foundation: they reduce passive learning to a series of Boolean satisfiability (SAT) problems of a common shape. Building on this observation, we develop a unified meta framework for passive learning that converts any algorithm for a model&#39;s word problem (i.e., whether a model accepts or rejects a given input) into a SAT-based passive learning algorithm. In addition, this construction lets us relate the computational complexity of a model&#39;s word problem directly to an upper bound on its passive learning problem. To illustrate its usefulness, we show that our framework recovers known SAT encodings for DFAs, LTL formulas, and context-free grammars, and that it extends to probabilistic finite automata.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18617" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18617" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18617" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">49. Convergence-Aware Temporal Exit for Efficient Spiking Neural Network Inference
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Yongqi Ding, Rui Zhang, Hanpu Deng, Lin Zuo</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> The Convergence-Aware Temporal Exit framework reduces inference latency and power consumption in spiking neural networks by leveraging output asymptotic stability to dynamically exit processing upon reaching joint spatio-temporal convergence. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Spiking Neural Networks (SNNs) have long been plagued by inefficiency in multi-timestep iterative inference. Existing early exit methods rely solely on spatial metrics and ignore spike temporal dynamics, resulting in suboptimal efficiency-performance trade-offs due to redundant confidence accumulation and prediction drift. In this paper, we establish the asymptotic stability of SNN&#39;s predicted outputs, and show that temporal prediction consistency can serve as a quantitative stable convergence metric. Based on this insight, we construct a spatio-temporal joint metric that integrates multi-step temporal prediction consistency with instantaneous spatial confidence, enabling immediate exit upon stable convergence to eliminate temporal redundancy. Furthermore, we relax the rigid constraint of multi-timestep consistency to a convergence-aware dynamic threshold across timesteps, thereby proposing the Convergence-Aware Temporal Exit (CATE) framework as a generalized confidence-based early exit paradigm, with the standard fixed confidence threshold serving as a special case. Extensive experiments across various foundational SNNs in 1D, 2D, and 3D benchmarks validated the effectiveness and generality of the proposed CATE framework. Notably, on CIFAR10-DVS, CATE reduces average inference timesteps and energy consumption by 67.6% and 66.07% respectively, achieving 86.8% accuracy with only 3.24 timesteps and even outperforming full-timestep inference by mitigating prediction drift.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.18185" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.18185" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.18185" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">cs.AI</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation / deep learning, representation learning, probabilistic modeling</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="arxiv-card card mb-4">
+            <div class="arxiv-title card-header">50. Transit Least Squares 2.0 with simultaneous GP detrending: A fast and sensitive transit search
+                
+            </div>
+            <div class="arxiv-abstract card-body">
+                <div class="arxiv-meta mb-3">
+                    
+                        <strong>Michael Hippke, René Heller</strong>
+                    
+                </div>
+                <div class="tldr-section mb-3">
+                    <p class="fst-italic text-muted"><strong>TLDR:</strong> TLS 2.0 integrates linear-time Gaussian process marginalization directly into exoplanet transit periodograms, enabling simultaneous stellar variability detrending at speeds orders of magnitude faster than conventional methods across CPUs and GPUs. (gemini)</p>
+                </div>
+                <div class="arxiv-abstract-text">Transit searches in stellar light curves are limited by stellar variability. Detrending filters applied before the search absorb part of the transit signal. Jointly modelling the variability and the transit avoids this loss, but has been considered too expensive for routine use. Our goal is a transit search that marginalises over stellar variability as fast as a conventional search on CPUs and GPUs, benchmarked against existing algorithms. We model the light curve as a Gaussian process (GP) baseline, a limb-darkened transit of free depth, and white noise, and evaluate the likelihood-ratio periodogram with the GP integrated out. With celerite-type kernels, we whiten data and templates in O(N) operations, derive the post-transit contribution of each transit from an explicit formula, and combine single events on the period and duration grids of Transit Least Squares (TLS). We use the simulated PLATO light curves of Talens et al. (2026). TLS 2.0 with simultaneous GP detrending recovers 62.7% of the 4000 injected planets (of 0.5-2 Earth radii, many of them too shallow to be found even without stellar variability), outperforming every single-configuration method, matching the six-window union of CETRA (62.6%), and approaching the unpublished umbra union (65.5%). Our algorithm is also the fastest tested. A two-year, 25 s PLATO light curve ($2.5\times10^6$ points) takes 81 s on one CPU core, 13 s on 16 cores, and about 2.5 s on a consumer GPU, compared to 12 min for CETRA, 13 min for BLS, 2 h for umbra, and years for nuance. The first year of the first PLATO long-pointing field can thus be searched in less than a day on one consumer GPU. Marginalising over stellar variability during a transit search is no longer computationally prohibitive. Both CPU and GPU implementations are released in TLS 2.0.</div>
+                <div class="mt-3">
+                    <div class="arxiv-links mt-2">
+                        <a class="btn btn-sm btn-outline-primary" href="https://arxiv.org/abs/2612.17665" target="_blank">arXiv</a>
+                        <a class="btn btn-sm btn-outline-success" href="https://arxiv.org/pdf/2612.17665" target="_blank">PDF</a>
+                        <a class="btn btn-sm btn-outline-secondary" href="https://ui.adsabs.harvard.edu/#abs/arXiv:2612.17665" target="_blank">ADS</a>
+                    </div>
+                </div>
+                <div class="mt-2">
+                    <div class="arxiv-scores">
+                        <span class="badge bg-success">Total Score: 9.2</span>
+                        <span class="badge bg-info text-dark">Author Score: 0.00</span>
+                        <span class="badge bg-primary">Semantic Score: 0.92</span>
+                        
+                            <span class="badge bg-secondary">astro-ph.EP</span>
+                        
+                        
+                            <span class="badge" style="background-color: #6f42c1; color: white;">Interest: cosmological inference, Bayesian methods, parameter estimation</span>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
         
     </div>
 
